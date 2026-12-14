@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 420" width="1080" height="420" fill="#121212">
+  <title>Stingraphic — I love design and coding.</title>
+  <style>
+    .mono { font: bold 20px 'Courier New',monospace; letter-spacing:1px }
+    .headline { font: 1000 112px 'Arial Black',Arial,sans-serif; stroke:#121212; stroke-width:4; letter-spacing:-5px }
+    .accent { fill:#ff5026 }
+    @media (prefers-reduced-motion: no-preference) {
+      #pupil { animation:look 5s ease-in-out infinite }
+      #eye { animation:blink 5s infinite }
+      #hand { animation:tap .42s ease-in-out infinite alternate }
+      #light { animation:pulse 2s ease-in-out infinite alternate }
+      #audio { animation:flow 3s linear infinite }
+    }
+    @keyframes look { 0%,45%,100%{transform:translate(10px,9px)} 55%,76%{transform:translate(-13px,0)} }
+    @keyframes blink { 0%,47%,51%,100%{transform:scaleY(1)} 49%{transform:scaleY(.06)} }
+    @keyframes tap { to{transform:translateY(-6px)} }
+    @keyframes pulse { to{opacity:.35} }
+    @keyframes flow { to{stroke-dashoffset:-120} }
+  </style>
+  <rect width="1080" height="420" fill="#fff"/>
+  <path d="M44 62H1036M44 363H1036" stroke="#121212" stroke-width="2"/>
+  <g class="mono">
+    <text x="44" y="42">STINGRAPHIC</text>
+    <circle id="light" cx="870" cy="35" r="7" class="accent"/>
+    <text x="1036" y="42" text-anchor="end">IN THE ZONE</text>
+    <text x="46" y="109" font-size="28">I LOVE</text>
+    <text x="44" y="400">&lt;design /&gt;</text>
+    <text x="1036" y="400" text-anchor="end">&lt;code /&gt;</text>
+  </g>
+  <g class="headline">
+    <text x="40" y="216" textLength="514" lengthAdjust="spacingAndGlyphs">DESIGN</text>
+    <text x="40" y="334" textLength="595" lengthAdjust="spacingAndGlyphs">&amp; CODING</text>
+  </g>
+  <circle cx="660" cy="322" r="14" class="accent"/>
+  <!-- Headphones, eye and laptop -->
+  <g transform="translate(838 194)" stroke="#121212" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="white">
+    <path d="M-92 2C-102-138 89-140 88-5" fill="none" stroke-width="13"/>
+    <rect x="61" y="-28" width="42" height="64" rx="21" fill="#bfc1c4"/>
+    <path d="M-73 140Q-72 56-13 53Q43 48 51 140Z" fill="#121212"/>
+    <path d="M-78-42L-12-80 61-47 64 36-5 80-78 39Z" fill="#dedfe1"/>
+    <path d="M-49-31L15-66 78-33 78 39 14 78-49 43Z"/>
+    <path d="M-78-42L-49-31M-78 39L-49 43"/>
+    <rect x="-110" y="-32" width="55" height="76" rx="26" fill="#121212"/>
+    <rect x="-109" y="-28" width="36" height="68" rx="18" fill="#dedfe1"/>
+    <path d="M-94-10V21" stroke="#ff5026"/>
+    <g transform="translate(19 4)">
+      <g id="eye">
+        <circle r="49"/>
+        <g id="pupil" stroke="none"><circle r="31" fill="#121212"/><circle cx="11" cy="-13" r="8"/></g>
+      </g>
+    </g>
+    <path d="M-45 101Q-26 135 20 119" stroke-width="20" fill="none" stroke="#dedfe1"/>
+    <g id="hand"><path d="M-1 128Q-4 95 28 104L49 121V132H0Z"/><path d="M17 117L23 129M30 115L37 128" stroke-width="4"/></g>
+    <path d="M-37 131H167V144H-24Z" fill="#dedfe1"/>
+    <path d="M36 131L65 24H193L165 131Z" fill="#202124"/>
+    <path d="M108 69L96 79 103 89M133 69L141 79 128 89" stroke="white" fill="none" stroke-width="5"/>
+    <path d="M124 63L112 95" stroke="#ff5026" stroke-width="5"/>
+    <path d="M-129 145H195"/>
+  </g>
+  <path id="audio" d="M300 393H780" stroke="#ff5026" stroke-width="10" stroke-dasharray="4 8 4 8 4 32 4 8 4 8 4 32"/>
+</svg>

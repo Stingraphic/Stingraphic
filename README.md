@@ -1,1 +1,1 @@
-<img src="./assets/sting.gif" width="100%" alt="Stingraphic — I love design and coding. A one-eyed robot wearing headphones types on a laptop." />
+<img src="./assets/sting.svg" width="100%" alt="Stingraphic — I love design and coding. A one-eyed robot in headphones types on a laptop." />
