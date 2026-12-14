@@ -10,13 +10,13 @@
       #far { animation:tap .36s ease-in-out infinite alternate-reverse }
       #hand { animation:tap .42s ease-in-out infinite alternate }
       #light { animation:pulse 2s ease-in-out infinite alternate }
-      #audio { animation:flow 1.875s linear infinite }
+      #audio { animation:flow 6s linear infinite }
     }
     @keyframes look { 0%,45%,100%{transform:translate(8px,3px)} 55%,76%{transform:translate(-8px,0)} }
     @keyframes blink { 0%,47%,51%,100%{transform:scaleY(1)} 49%{transform:scaleY(.06)} }
     @keyframes tap { to{transform:rotate(-3deg)} }
     @keyframes pulse { to{opacity:.35} }
-    @keyframes flow { to{stroke-dashoffset:-75} }
+    @keyframes flow { to{stroke-dashoffset:-240} }
   </style>
   <rect width="1080" height="420" fill="#fff"/>
   <path d="M44 62H1036M44 363H1036" stroke="#121212" stroke-width="2"/>
@@ -87,5 +87,5 @@
     <use href="#lid" fill="#888"/>
     <path d="M188 229L210 142Q210 140 214 140L279 135" stroke="#fafafa" stroke-width="1.8" fill="none"/>
   </g>
-  <path id="audio" d="M240 393H840" stroke="#000" stroke-width="10" stroke-dasharray="17 3 17 3 17 18"/>
+  <path id="audio" d="M192 393H912" stroke="#000" stroke-width="10" stroke-dasharray="17 3 17 3 17 183"/>
 </svg>
