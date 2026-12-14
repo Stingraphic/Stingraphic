@@ -6,22 +6,30 @@
     .accent { fill:#ff5026 }
     @media (prefers-reduced-motion: no-preference) {
       #pupil { animation:look 5s ease-in-out infinite }
+      #letter-eye { animation:blink 4.6s -1s infinite }
+      #letter-pupil { animation:glance 4.6s -1s ease-in-out infinite }
       #eye { animation:blink 5s infinite }
       #far { animation:tap .36s ease-in-out infinite alternate-reverse }
       #hand { animation:tap .42s ease-in-out infinite alternate }
       #light { animation:pulse 2s ease-in-out infinite alternate }
-      #audio { animation:flow 6s linear infinite }
+      #audio { animation:flow 3s linear infinite }
     }
+    @keyframes glance { 0%,40%,100%{transform:translate(8px,1px)} 53%,73%{transform:translate(-8px,-2px)} }
     @keyframes look { 0%,45%,100%{transform:translate(8px,3px)} 55%,76%{transform:translate(-8px,0)} }
     @keyframes blink { 0%,47%,51%,100%{transform:scaleY(1)} 49%{transform:scaleY(.06)} }
     @keyframes tap { to{transform:rotate(-3deg)} }
     @keyframes pulse { to{opacity:.35} }
-    @keyframes flow { to{stroke-dashoffset:-240} }
+    @keyframes flow { to{stroke-dashoffset:-120} }
   </style>
   <rect width="1080" height="420" fill="#fff"/>
   <path d="M44 62H1036M44 363H1036" stroke="#121212" stroke-width="2"/>
   <g class="mono">
-    <text x="44" y="42">STINGRAPHIC</text>
+    <g id="logo" transform="translate(44 23) scale(.07) translate(-81 -58)" fill="none" stroke="#121212" stroke-width="19">
+      <path d="M230 68L372 149V311L230 392 90 311V149Z"/>
+      <path d="M90 149L260 247M90 311L372 149M164 106L307 188M163 269L306 352"/>
+      <path d="M260 247L372 311" stroke-dasharray="32 6" stroke-dashoffset="35"/>
+    </g>
+    <text x="73" y="42">STINGRAPHIC</text>
     <circle id="light" cx="727" cy="35" r="7" class="accent"/>
     <text x="1036" y="42" text-anchor="end">github.com/Stingraphic</text>
     <text x="46" y="109" font-size="28">I LOVE</text>
@@ -30,7 +38,18 @@
   </g>
   <g class="headline">
     <text x="40" y="216" textLength="514" lengthAdjust="spacingAndGlyphs">DESIGN</text>
-    <text x="40" y="334" textLength="595" lengthAdjust="spacingAndGlyphs">&amp; CODING</text>
+    <text x="40" y="334" textLength="208" lengthAdjust="spacingAndGlyphs">&amp; C</text>
+    <text x="338" y="334" textLength="297" lengthAdjust="spacingAndGlyphs">DING</text>
+  </g>
+  <g transform="translate(296 294)" aria-label="O">
+    <g id="letter-eye">
+      <ellipse rx="43" ry="43"/>
+      <circle r="29" fill="white"/>
+      <g id="letter-pupil">
+        <circle r="18"/>
+        <circle cx="6" cy="-7" r="4.5" fill="white"/>
+      </g>
+    </g>
   </g>
   <circle cx="660" cy="322" r="14" class="accent"/>
   <defs>
@@ -87,5 +106,5 @@
     <use href="#lid" fill="#888"/>
     <path d="M188 229L210 142Q210 140 214 140L279 135" stroke="#fafafa" stroke-width="1.8" fill="none"/>
   </g>
-  <path id="audio" d="M192 393H912" stroke="#000" stroke-width="10" stroke-dasharray="17 3 17 3 17 183"/>
+  <path id="audio" d="M192 393H912" stroke="#000" stroke-width="10" stroke-dasharray="17 3 17 3 17 63"/>
 </svg>
