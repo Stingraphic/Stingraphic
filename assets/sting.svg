@@ -34,10 +34,6 @@
   </g>
   <circle cx="660" cy="322" r="14" class="accent"/>
   <defs>
-    <pattern id="pencil" width="11" height="10" patternUnits="userSpaceOnUse">
-      <path d="M-1 1L2-2M-1 6L6-1M-1 11L12-1M4 11L12 4M9 11L12 9" fill="none" stroke="#171717" stroke-opacity=".32" stroke-width=".85"/>
-      <path d="M1 4L4 0M4 9L10 2" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/>
-    </pattern>
     <pattern id="keys" width="10" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-6)">
       <rect width="10" height="5" fill="#444"/>
       <rect width="8" height="3.5" rx="1" fill="#eee"/>
@@ -48,15 +44,14 @@
     <radialGradient id="glass" cx=".65" cy=".4" r=".65">
       <stop offset=".5" stop-color="white"/><stop offset="1" stop-color="#ccc"/>
     </radialGradient>
-    <path id="face" d="M70 59L119 30 170 64 165 138 113 167 67 138Z"/>
+    <path id="face" d="M70 59L119 45 170 64 165 138 113 167 67 138Z"/>
     <path id="lid" d="M183 228L205 141Q206 136 211 136L279 131Q286 131 284 138L263 211Q262 215 258 216L188 233Q182 234 183 228Z"/>
   </defs>
-  <g transform="translate(683 57) scale(1.23)" stroke="#101010" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.3" fill="url(#metal)">
+  <g transform="translate(683 57) scale(1.23)" stroke="#101010" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.85" fill="url(#metal)">
     <!-- Keyboard sits behind both arms -->
     <path d="M112 216L199 196 250 207 184 233 114 221Q111 220 112 216Z" fill="#666"/>
     <path d="M112 216L193 189 234 202 184 229Z" fill="url(#keys)"/>
     <path d="M46 216Q47 168 76 158L108 157Q126 169 142 185Q148 190 159 186L161 199Q136 207 118 185L118 207Z" fill="#515151"/>
-    <path d="M49 214Q51 176 73 162L112 171 116 206Z" fill="url(#pencil)" stroke="none"/>
     <!-- Far arm and curled fingers -->
     <g transform="translate(117 174)">
       <g id="far">
@@ -69,34 +64,28 @@
       <g id="hand">
         <path d="M4-6Q11 17 21 19Q35 20 53 13Q71 3 83 22Q89 32 82 32L78 29Q79 38 72 34L68 30Q67 37 61 33Q62 24 51 28L25 34Q1 39-9 5Q-12-7-2-10Q2-11 4-6Z" />
         <path d="M78 29Q76 18 66 15M68 30Q66 21 58 21" fill="none"/>
-        <path d="M-7 3Q4 38 25 31L52 25Q58 23 63 27L57 16Q18 30 10 19L-1-4Z" fill="url(#pencil)" stroke="none"/>
       </g>
     </g>
     <!-- Hexagonal shell and headset -->
     <ellipse cx="168" cy="102" rx="11" ry="21"/>
-    <path d="M34 60L82 31 119 30 70 59 67 138 113 167 90 165 32 132Z" fill="#696969"/>
-    <path d="M34 60L82 31 119 30 70 59Z"/>
-    <path d="M34 60L70 59 67 138 32 132Z" fill="url(#pencil)"/>
-    <path d="M40 85C46 12 126-1 162 61L155 65C118 11 61 24 53 85Z"/>
+    <path d="M34 60L82 42 119 45 70 59 67 138 113 167 90 165 32 132Z" fill="#696969"/>
+    <path d="M34 60L82 42 119 45 70 59Z"/>
+    <path d="M40 85C46 6 135-6 168 75L160 78C128 7 61 18 53 85Z"/>
     <use href="#face" fill="#eee"/>
-    <use href="#face" fill="url(#pencil)"/>
     <rect x="28" y="76" width="39" height="51" rx="19"/>
     <ellipse cx="42" cy="101" rx="17" ry="25"/>
     <ellipse cx="41" cy="101" rx="13" ry="21" fill="#666" stroke-width="1"/>
-    <ellipse cx="41" cy="101" rx="13" ry="21" fill="url(#pencil)" stroke="none"/>
     <ellipse cx="122" cy="102" rx="38" ry="41" fill="#555"/>
     <ellipse cx="124" cy="100" rx="37" ry="40" fill="url(#glass)"/>
     <g transform="translate(124 100)">
       <g id="eye">
         <g id="pupil" stroke="none">
           <ellipse rx="23" ry="25" fill="#151515"/>
-          <ellipse rx="22" ry="24" fill="url(#pencil)"/>
           <ellipse cx="11" cy="-10" rx="4.6" ry="6" fill="#fff" transform="rotate(-20 11 -10)"/>
         </g>
       </g>
     </g>
     <use href="#lid" fill="#888"/>
-    <use href="#lid" fill="url(#pencil)"/>
     <path d="M188 229L210 142Q210 140 214 140L279 135" stroke="#fafafa" stroke-width="1.8" fill="none"/>
   </g>
   <path id="audio" d="M300 393H780" stroke="#ff5026" stroke-width="10" stroke-dasharray="4 8 4 8 4 32 4 8 4 8 4 32"/>
