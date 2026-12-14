@@ -101,5 +101,5 @@
     <use href="#lid" fill="#888"/>
     <path d="M188 229L210 142Q210 140 214 140L279 135" stroke="#fafafa" stroke-width="1.8" fill="none"/>
   </g>
-  <path id="audio" d="M192 393H912" stroke="#000" stroke-width="10" stroke-dasharray="17 3 17 3 17 63"/>
+  <path id="audio" d="M192 393H912" stroke="#ff5026" stroke-width="10" stroke-dasharray="4 8 4 8 4 92"/>
 </svg>
