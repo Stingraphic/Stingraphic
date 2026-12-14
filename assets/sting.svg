@@ -24,12 +24,7 @@
   <rect width="1080" height="420" fill="#fff"/>
   <path d="M44 62H1036M44 363H1036" stroke="#121212" stroke-width="2"/>
   <g class="mono">
-    <g id="logo" transform="translate(44 23) scale(.07) translate(-81 -58)" fill="none" stroke="#121212" stroke-width="19">
-      <path d="M230 68L372 149V311L230 392 90 311V149Z"/>
-      <path d="M90 149L260 247M90 311L372 149M164 106L307 188M163 269L306 352"/>
-      <path d="M260 247L372 311" stroke-dasharray="32 6" stroke-dashoffset="35"/>
-    </g>
-    <text x="73" y="42">STINGRAPHIC</text>
+    <text x="44" y="42">STINGRAPHIC</text>
     <circle id="light" cx="727" cy="35" r="7" class="accent"/>
     <text x="1036" y="42" text-anchor="end">github.com/Stingraphic</text>
     <text x="46" y="109" font-size="28">I LOVE</text>
@@ -70,11 +65,11 @@
     <!-- Keyboard sits behind both arms -->
     <path d="M112 216L199 196 250 207 184 233 114 221Q111 220 112 216Z" fill="#666"/>
     <path d="M112 216L193 189 234 202 184 229Z" fill="url(#keys)"/>
-    <path d="M46 216Q47 168 76 158L108 157Q126 169 142 185Q148 190 159 186L161 199Q136 207 118 185L118 207Z" fill="#515151"/>
+    <path d="M46 216Q47 168 76 158L108 157Q118 162 118 174L118 185L118 207Z" fill="#515151"/>
     <!-- Far arm and curled fingers -->
     <g transform="translate(117 174)">
       <g id="far">
-        <path d="M0-4Q22 18 33 14C46 10 55 3 65 14Q72 25 65 25L62 23Q62 31 55 27Q53 35 48 29Q46 21 39 23Q16 30 0 9" />
+        <path d="M-3-7Q22 18 33 14C46 10 55 3 65 14Q72 25 65 25L62 23Q62 31 55 27Q53 35 48 29Q46 21 39 23Q16 30 -1 9" />
         <path d="M62 23Q61 16 57 14M55 27Q54 19 50 17M48 29Q46 20 40 20" fill="none"/>
       </g>
     </g>
