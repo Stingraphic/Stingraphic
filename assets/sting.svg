@@ -29,7 +29,7 @@
   </style>
   <rect width="1080" height="420" fill="#fff"/>
   <path d="M44 62H1036M44 363H1036" stroke="#121212" stroke-width="2"/>
-  <path id="profile-arrow" d="M646 37H704M696 29L704 37 696 45" fill="none" stroke="#121212" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="profile-arrow" d="M646 29H680V20L704 37 680 54V45H646Z" fill="#000"/>
   <g class="mono">
     <text x="44" y="42">STINGRAPHIC</text>
     <circle id="light" cx="727" cy="37" r="7" class="accent"/>
