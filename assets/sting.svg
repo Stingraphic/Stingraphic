@@ -10,9 +10,16 @@
       #eye { animation:blink 5s infinite }
       #far { animation:tap .36s ease-in-out infinite alternate-reverse }
       #hand { animation:tap .42s ease-in-out infinite alternate }
+      #profile-arrow { animation:fly 3.6s linear infinite, reveal 3.6s linear infinite }
       #light { animation:pulse 2s ease-in-out infinite alternate }
       #audio { animation:flow 3s linear infinite }
     }
+    @keyframes fly {
+      0% { transform:translateX(-430px); animation-timing-function:cubic-bezier(.35,0,.22,1) }
+      74%,88% { transform:translateX(0) }
+      100% { transform:translateX(0) }
+    }
+    @keyframes reveal { 0%,100%{opacity:0} 10%,88%{opacity:1} }
     @keyframes glance { 0%,40%,100%{transform:translate(8px,1px)} 53%,73%{transform:translate(-8px,-2px)} }
     @keyframes look { 0%,45%,100%{transform:translate(8px,3px)} 55%,76%{transform:translate(-8px,0)} }
     @keyframes blink { 0%,47%,51%,100%{transform:scaleY(1)} 49%{transform:scaleY(.06)} }
@@ -22,6 +29,7 @@
   </style>
   <rect width="1080" height="420" fill="#fff"/>
   <path d="M44 62H1036M44 363H1036" stroke="#121212" stroke-width="2"/>
+  <path id="profile-arrow" d="M646 37H704M696 29L704 37 696 45" fill="none" stroke="#121212" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
   <g class="mono">
     <text x="44" y="42">STINGRAPHIC</text>
     <circle id="light" cx="727" cy="37" r="7" class="accent"/>
