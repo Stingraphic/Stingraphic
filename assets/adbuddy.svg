@@ -8,7 +8,7 @@
   <text font-family="Courier New,monospace" font-weight="bold" font-size="15" x="161" y="42">iOS 16+</text>
   <text x="159" y="93" font-family="Arial Black,Helvetica Neue,Arial,sans-serif" font-weight="900" font-size="45" letter-spacing="-2">ADBuddy</text>
   <path d="M161 111H411" stroke="#121212" stroke-width="2"/>
-  <text x="161" y="141" font-family="Arial,sans-serif" font-size="20">Control Android TV and</text>
-  <text x="161" y="166" font-family="Arial,sans-serif" font-size="20">install APKs over Wi-Fi.</text>
+  <text x="161" y="141" font-family="Arial,sans-serif" font-size="17">Control Android TV and</text>
+  <text x="161" y="163" font-family="Arial,sans-serif" font-size="17">install APKs over Wi-Fi.</text>
   </g>
 </svg>
