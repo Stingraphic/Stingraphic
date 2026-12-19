@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="220" viewBox="0 0 540 220" fill="#121212">
+  <title>USBuddy — Clean up USB drives and remove duplicate files.</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      #eye {animation:blink 5s -1.5s infinite}
+      #iris {animation:look 5s -1.5s ease-in-out infinite}
+    }
+    @keyframes blink {0%,47%,51%,100% {transform:scaleY(1)} 49% {transform:scaleY(.06)}}
+    @keyframes look {0%,20%,100% {transform:translateX(0)} 32%,65% {transform:translateX(5px)} 76%,90% {transform:translateX(-4px)}}
+  </style>
+  <rect width="540" height="220" fill="white"/>
+  <g transform="translate(44 0) scale(1.1)">
+  <rect x="1.5" y="1.5" width="437" height="197" rx="20" stroke="#121212" stroke-width="3" fill="none"/>
+  <g fill="none" stroke="#121212" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(32 82 108)">
+      <rect x="59" y="35" width="46" height="42" rx="3" fill="#ddd"/>
+      <path d="M70 47v10m24-10v10" stroke-width="7" stroke-linecap="butt"/>
+      <rect x="46" y="70" width="72" height="101" rx="23" fill="#555"/>
+      <rect x="46" y="70" width="72" height="94" rx="23" fill="#151515"/>
+      <path d="M75 149h14" stroke="white" stroke-width="5"/>
+    </g>
+    <path d="M393 46l19-19m-17 0h17v17"/>
+  </g>
+  <g transform="translate(81 109)">
+    <g id="eye">
+      <circle r="23" fill="white" stroke="#121212" stroke-width="3"/>
+      <g id="iris"><circle r="14"/><circle cx="5" cy="-6" r="3.5" fill="white"/></g>
+    </g>
+  </g>
+  <text font-family="Courier New,monospace" font-weight="bold" font-size="15" x="161" y="42">iOS 26+ / iPadOS 26+</text>
+  <text x="159" y="93" font-family="Arial Black,Helvetica Neue,Arial,sans-serif" font-weight="900" font-size="45" letter-spacing="-2">USBuddy</text>
+  <path d="M161 111H411" stroke="#121212" stroke-width="2"/>
+  <text x="161" y="141" font-family="Arial,sans-serif" font-size="20">Clean up USB drives and</text>
+  <text x="161" y="166" font-family="Arial,sans-serif" font-size="20">remove duplicate files.</text>
+  </g>
+</svg>
